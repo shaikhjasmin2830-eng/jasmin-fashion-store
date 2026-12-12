@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Green Leaf Café</title>
+<style>
+:root{--leaf:#1f4d3a;--mint:#e4f1e8;--lime:#c8e66a;--ink:#17231d;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Trebuchet MS',Verdana,sans-serif;background:var(--mint);color:var(--ink);line-height:1.6}
+header,section,footer{padding:1.5rem 6vw}
+header{display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;background:var(--leaf);color:var(--white)}
+nav a{color:var(--white);margin-right:1.2rem;text-decoration:none}
+.hero{background:var(--leaf);color:var(--white);padding-block:5rem}
+h1{font:700 clamp(2.5rem,8vw,5rem)/1.05 Georgia,serif;max-width:12ch}
+h2{font:700 2rem Georgia,serif;margin-bottom:1rem}
+.hero p{margin:1.2rem 0 2rem}
+.btn{display:inline-block;background:var(--lime);color:var(--ink);padding:.8rem 1.6rem;border-radius:99px;text-decoration:none;font-weight:700}
+ul{list-style:none;max-width:34rem}
+li{display:flex;justify-content:space-between;padding:.8rem 0;border-bottom:2px dotted var(--leaf)}
+footer{background:var(--ink);color:var(--white)}
+</style>
+</head>
+<body>
+<header>
+  <strong>Green Leaf Café</strong>
+  <nav><a href="#menu">Menu</a><a href="#visit">Visit</a></nav>
+</header>
+<section class="hero">
+  <h1>Fresh coffee, slow mornings</h1>
+  <p>Small-batch brews and warm bakes, made every day.</p>
+  <a class="btn" href="#menu">See the menu</a>
+</section>
+<section id="menu">
+  <h2>Menu</h2>
+  <ul>
+    <li><span>Filter coffee</span><span>₹90</span></li>
+    <li><span>Cappuccino</span><span>₹160</span></li>
+    <li><span>Masala chai</span><span>₹60</span></li>
+    <li><span>Banana bread</span><span>₹120</span></li>
+  </ul>
+</section>
+<section id="visit">
+  <h2>Visit us</h2>
+  <p>Open every day, 8 am to 10 pm.</p>
+</section>
+<footer>© 2026 Green Leaf Café</footer>
+</body>
+</html>
